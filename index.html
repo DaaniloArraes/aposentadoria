@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Elegibilidade para Aposentadoria</title>
+</head>
+<body>
+<h2>Verificação de Aposentadoria</h2>
+<script>
+let idade = parseInt(prompt("Digite sua idade:"));
+let contribuicao = parseInt(prompt("Digite seu tempo de contribuição em anos:"));
+if (idade >= 65 || contribuicao >= 30) {
+    document.write("<h3>Você pode se aposentar.</h3>");
+} else {
+    document.write("<h3>Você ainda não pode se aposentar.</h3>");
+}
+</script>
+</body>
+</html>
